@@ -45,6 +45,14 @@
       "destination": "/zh/works/little-ke-2/index.html"
     },
     {
+      "source": "/zh/works/little-ke-3",
+      "destination": "/zh/works/little-ke-3/index.html"
+    },
+    {
+      "source": "/zh/works/little-ke-3/",
+      "destination": "/zh/works/little-ke-3/index.html"
+    },
+    {
       "source": "/zh/works/xiaoke",
       "destination": "/zh/works/xiaoke/index.html"
     },
@@ -91,6 +99,14 @@
     {
       "source": "/en/works/little-ke-2/",
       "destination": "/en/works/little-ke-2/index.html"
+    },
+    {
+      "source": "/en/works/little-ke-3",
+      "destination": "/en/works/little-ke-3/index.html"
+    },
+    {
+      "source": "/en/works/little-ke-3/",
+      "destination": "/en/works/little-ke-3/index.html"
     },
     {
       "source": "/en/works/xiaoke",

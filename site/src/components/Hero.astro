@@ -4,10 +4,11 @@ import Material from './Material.astro';
 import {t,url,info,words} from '../lib/content';
 const {item,lang}=Astro.props;const video=item.hero.kind==='video';const w=words(lang);
 const firstPackLoose=['zaoan','aini','wanan'].map((id,i)=>({src:`media/${id}-480.webp`,alt:{zh:['早安的小克','爱你的小克','晚安的小克'][i],en:['Little Ke says good morning','Little Ke sends love','Little Ke says good night'][i]}}));
-const volTwoPosters=['qidai','dianzan','bixin'].map(id=>`media/${id}-480.webp`);
-const loose = item.path==='little-ke' ? firstPackLoose : item.path==='little-ke-2'
+const friendsByVolume={'little-ke-2':['qidai','dianzan','bixin'],'little-ke-3':['zaijian','xiangni','shengri']};
+const posters=(friendsByVolume[item.path] || []).map(id=>`media/${id}-480.webp`);
+const loose = item.path==='little-ke' ? firstPackLoose : posters.length
   ? item.spreads.flatMap(spread=>spread.pieces)
-      .filter(piece=>volTwoPosters.includes(piece.poster))
+      .filter(piece=>posters.includes(piece.poster))
       .map(piece=>({src:piece.poster,alt:piece.alt}))
   : [];
 ---

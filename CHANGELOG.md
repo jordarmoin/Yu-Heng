@@ -2,6 +2,11 @@
 
 ## [Unreleased]
 
+### 2026-11-22 · Publish Little Ke · Vol. 3
+
+- Add 23 animated stickers in four bilingual spreads, with the “Hi” cover, individual HD GIFs, a download bundle and a sharing card.
+- Place Vol. 3 first among the Little Ke works in the home album.
+
 ### 2026-11-20 · Add Xiao Ke’s letter-by-letter bubble sound
 
 - Add nine original CC0 paper taps to the Xiao Ke playground and asset catalogue. The toggle plays each tap as its character appears. WAV downloads and the license are available in the playground.

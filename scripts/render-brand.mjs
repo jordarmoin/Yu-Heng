@@ -54,8 +54,8 @@ const card = (w) => {
       ${film ? print(media(film, big(film.cover.poster || film.cover.src)), 'p-home') : ''}${set ? cutout(media(set, big(set.cover.src)), 'c-home') : ''}`;
   }
   const stickers = friends(w);
-  // Vol. 2 already uses its first sticker as the Hero pose.
-  const firstFriend = w.id === 'little-ke-2' ? stickers[1] : stickers[0];
+  // The numbered volumes already use their first sticker as the cover pose.
+  const firstFriend = ['little-ke-2', 'little-ke-3'].includes(w.id) ? stickers[1] : stickers[0];
   const art = transparent(w)
     ? cutout(media(w, big(firstFriend)), 'c-f0') + cutout(media(w, big(stickers.at(-1))), 'c-f1') + cutout(media(w, big(w.cover.src)), 'c-main')
     : print(media(w, big(w.hero.poster || w.cover.src)), 'p-film');

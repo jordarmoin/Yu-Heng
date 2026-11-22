@@ -1,0 +1,249 @@
+type: work
+status: published
+order: 15
+seed: 8623
+size: M
+title:
+  zh: 章鱼小克 · 第三辑
+  en: Little Ke · Vol. 3
+medium:
+  zh: 动态表情
+  en: animated stickers
+spec:
+  zh: 23 枚
+  en: "23"
+year: 2026
+tools:
+  - Python
+  - Skia
+  - numpy
+summary:
+  zh: 聊天里天天要说的那几句，交给小克用身体说完。
+  en: The lines you type every day, acted out by Ke.
+cover:
+  src: media/cover-960.webp
+  alt:
+    zh: 小克举起手臂打招呼
+    en: Little Ke raises an arm to say hi
+hero:
+  kind: image
+  src: media/cover-1600.webp
+  alt:
+    zh: 章鱼小克第三辑封面，小克挥着手臂说你好
+    en: Little Ke waves hello on the cover of Vol. 3
+spreads:
+  - template: scatter
+    text:
+      zh: 先打个招呼
+      en: first, say hi
+    pieces:
+      - src: media/nihao-animated-480.webp
+        poster: media/nihao-480.webp
+        alt:
+          zh: 小章鱼动态表情：你好
+          en: "Animated octopus sticker: Hi"
+        name:
+          zh: 你好
+          en: Hi
+      - src: media/zaijian-animated-480.webp
+        poster: media/zaijian-480.webp
+        alt:
+          zh: 小章鱼动态表情：再见
+          en: "Animated octopus sticker: Bye"
+        name:
+          zh: 再见
+          en: Bye
+      - src: media/zaide-animated-480.webp
+        poster: media/zaide-480.webp
+        alt:
+          zh: 小章鱼动态表情：在的在的
+          en: "Animated octopus sticker: I’m here"
+        name:
+          zh: 在的在的
+          en: I’m here
+      - src: media/laile-animated-480.webp
+        poster: media/laile-480.webp
+        alt:
+          zh: 小章鱼动态表情：来了来了
+          en: "Animated octopus sticker: Coming!"
+        name:
+          zh: 来了来了
+          en: Coming!
+  - template: scatter
+    text:
+      zh: 回一句就够了
+      en: one reply is enough
+    pieces:
+      - src: media/haode-animated-480.webp
+        poster: media/haode-480.webp
+        alt:
+          zh: 小章鱼动态表情：好的
+          en: "Animated octopus sticker: Okay"
+        name:
+          zh: 好的
+          en: Okay
+      - src: media/shaodeng-animated-480.webp
+        poster: media/shaodeng-480.webp
+        alt:
+          zh: 小章鱼动态表情：稍等
+          en: "Animated octopus sticker: One moment"
+        name:
+          zh: 稍等
+          en: One moment
+      - src: media/jujue-animated-480.webp
+        poster: media/jujue-480.webp
+        alt:
+          zh: 小章鱼动态表情：拒绝
+          en: "Animated octopus sticker: Nope"
+        name:
+          zh: 拒绝
+          en: Nope
+      - src: media/anpai-animated-480.webp
+        poster: media/anpai-480.webp
+        alt:
+          zh: 小章鱼动态表情：安排
+          en: "Animated octopus sticker: On it"
+        name:
+          zh: 安排
+          en: On it
+      - src: media/rangwo-animated-480.webp
+        poster: media/rangwo-480.webp
+        alt:
+          zh: 小章鱼动态表情：让我看看
+          en: "Animated octopus sticker: Let me see"
+        name:
+          zh: 让我看看
+          en: Let me see
+  - template: scatter
+    text:
+      zh: 不好意思说的，交给手臂
+      en: what's hard to say, the arms say
+    pieces:
+      - src: media/duibuqi-animated-480.webp
+        poster: media/duibuqi-480.webp
+        alt:
+          zh: 小章鱼动态表情：对不起
+          en: "Animated octopus sticker: I’m sorry"
+        name:
+          zh: 对不起
+          en: I’m sorry
+      - src: media/meiguanxi-animated-480.webp
+        poster: media/meiguanxi-480.webp
+        alt:
+          zh: 小章鱼动态表情：没关系
+          en: "Animated octopus sticker: It’s okay"
+        name:
+          zh: 没关系
+          en: It’s okay
+      - src: media/xinku-animated-480.webp
+        poster: media/xinku-480.webp
+        alt:
+          zh: 小章鱼动态表情：辛苦了
+          en: "Animated octopus sticker: Thanks for your hard work"
+        name:
+          zh: 辛苦了
+          en: Thanks for your hard work
+      - src: media/jiayou-animated-480.webp
+        poster: media/jiayou-480.webp
+        alt:
+          zh: 小章鱼动态表情：加油
+          en: "Animated octopus sticker: You’ve got this"
+        name:
+          zh: 加油
+          en: You’ve got this
+      - src: media/xiangni-animated-480.webp
+        poster: media/xiangni-480.webp
+        alt:
+          zh: 小章鱼动态表情：想你了
+          en: "Animated octopus sticker: Miss you"
+        name:
+          zh: 想你了
+          en: Miss you
+      - src: media/shengri-animated-480.webp
+        poster: media/shengri-480.webp
+        alt:
+          zh: 小章鱼动态表情：生日快乐
+          en: "Animated octopus sticker: Happy birthday"
+        name:
+          zh: 生日快乐
+          en: Happy birthday
+      - src: media/gongxi-animated-480.webp
+        poster: media/gongxi-480.webp
+        alt:
+          zh: 小章鱼动态表情：恭喜恭喜
+          en: "Animated octopus sticker: Congrats!"
+        name:
+          zh: 恭喜恭喜
+          en: Congrats!
+  - template: scatter
+    text:
+      zh: 今天的状态
+      en: how today is going
+    pieces:
+      - src: media/liekai-animated-480.webp
+        poster: media/liekai-480.webp
+        alt:
+          zh: 小章鱼动态表情：我裂开了
+          en: "Animated octopus sticker: I’m falling apart"
+        name:
+          zh: 我裂开了
+          en: I’m falling apart
+      - src: media/dani-animated-480.webp
+        poster: media/dani-480.webp
+        alt:
+          zh: 小章鱼动态表情：打你
+          en: "Animated octopus sticker: Bonk!"
+        name:
+          zh: 打你
+          en: Bonk!
+      - src: media/chong-animated-480.webp
+        poster: media/chong-480.webp
+        alt:
+          zh: 小章鱼动态表情：冲！
+          en: "Animated octopus sticker: Let’s go!"
+        name:
+          zh: 冲！
+          en: Let’s go!
+      - src: media/jiuming-animated-480.webp
+        poster: media/jiuming-480.webp
+        alt:
+          zh: 小章鱼动态表情：救命
+          en: "Animated octopus sticker: Help!"
+        name:
+          zh: 救命
+          en: Help!
+      - src: media/bushiwo-animated-480.webp
+        poster: media/bushiwo-480.webp
+        alt:
+          zh: 小章鱼动态表情：不是我
+          en: "Animated octopus sticker: Wasn’t me"
+        name:
+          zh: 不是我
+          en: Wasn’t me
+      - src: media/azhe-animated-480.webp
+        poster: media/azhe-480.webp
+        alt:
+          zh: 小章鱼动态表情：啊这
+          en: "Animated octopus sticker: Uh…"
+        name:
+          zh: 啊这
+          en: Uh…
+      - src: media/bailan-animated-480.webp
+        poster: media/bailan-480.webp
+        alt:
+          zh: 小章鱼动态表情：摆烂
+          en: "Animated octopus sticker: I give up"
+        name:
+          zh: 摆烂
+          en: I give up
+files:
+  - path: files/stickers/
+    kind: folder
+    label:
+      zh: 23 枚高清 GIF
+      en: 23 HD GIFs
+  - path: files/stickers.zip
+    kind: bundle
+    label:
+      zh: 打包下载 .zip
+      en: Download bundle .zip
