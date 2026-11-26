@@ -1,0 +1,74 @@
+{
+  "type": "work",
+  "status": "published",
+  "order": 2,
+  "seed": 4192,
+  "size": "L",
+  "year": 2026,
+  "title": {
+    "zh": "万象·廿四星野",
+    "en": "Starfields of the Twenty-Four Solar Terms"
+  },
+  "medium": {
+    "zh": "二十四节气互动作品",
+    "en": "Interactive solar-term exhibit"
+  },
+  "spec": {
+    "zh": "4 分 30 秒",
+    "en": "4 min 30 sec"
+  },
+  "summary": {
+    "zh": "从星野进入四季，沿二十四节气走过一年。收录第二轮演示与第三轮 A3 海报。",
+    "en": "A year in twenty-four solar terms, from the starfield through the four seasons. Includes the second-round demo and third-round A3 poster."
+  },
+  "cover": {
+    "src": "media/cover.webp",
+    "alt": {
+      "zh": "万象·廿四星野",
+      "en": "Starfields of the Twenty-Four Solar Terms"
+    }
+  },
+  "hero": {
+    "kind": "video",
+    "src": "files/demo.mp4",
+    "poster": "media/cover.webp",
+    "alt": {
+      "zh": "万象·廿四星野",
+      "en": "Starfields of the Twenty-Four Solar Terms"
+    }
+  },
+  "files": [
+    {
+      "path": "files/demo.mp4",
+      "label": {
+        "zh": "完整演示",
+        "en": "Full demo"
+      }
+    },
+    {
+      "path": "files/poster-a3.jpg",
+      "label": {
+        "zh": "第三轮 A3 海报",
+        "en": "Third-round A3 poster"
+      }
+    }
+  ],
+  "spreads": [
+    {
+      "template": "text-margin",
+      "text": {
+        "zh": "第三轮 A3 海报把节气排成一年的圆环。",
+        "en": "The third-round A3 poster arranges the solar terms in an annual circle."
+      },
+      "pieces": [
+        {
+          "src": "media/poster.webp",
+          "alt": {
+            "zh": "万象·廿四星野第三轮 A3 海报",
+            "en": "Starfields, third-round A3 poster"
+          }
+        }
+      ]
+    }
+  ]
+}

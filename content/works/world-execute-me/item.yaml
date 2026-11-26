@@ -1,0 +1,77 @@
+{
+  "type": "work",
+  "status": "published",
+  "order": 1,
+  "seed": 4191,
+  "size": "L",
+  "year": 2026,
+  "title": {
+    "zh": "world.execute(me);",
+    "en": "world.execute(me);"
+  },
+  "medium": {
+    "zh": "音乐影像",
+    "en": "Music visual"
+  },
+  "spec": {
+    "zh": "3 分 33 秒 · 第 1 段",
+    "en": "3 min 33 sec · Part 1"
+  },
+  "summary": {
+    "zh": "配合 Mili 歌曲制作的音乐影像。 全片分为 5 段，可在页面下方下载。",
+    "en": "A music visual set to the song by Mili. Download all 5 parts below."
+  },
+  "cover": {
+    "src": "media/cover.webp",
+    "alt": {
+      "zh": "world.execute(me);",
+      "en": "world.execute(me);"
+    }
+  },
+  "hero": {
+    "kind": "video",
+    "src": "files/part-01.mp4",
+    "poster": "media/cover.webp",
+    "alt": {
+      "zh": "world.execute(me);",
+      "en": "world.execute(me);"
+    }
+  },
+  "files": [
+    {
+      "path": "files/part-01.mp4",
+      "label": {
+        "zh": "第 1 段 / 共 5 段",
+        "en": "Part 1 of 5"
+      }
+    },
+    {
+      "path": "files/part-02.mp4",
+      "label": {
+        "zh": "第 2 段 / 共 5 段",
+        "en": "Part 2 of 5"
+      }
+    },
+    {
+      "path": "files/part-03.mp4",
+      "label": {
+        "zh": "第 3 段 / 共 5 段",
+        "en": "Part 3 of 5"
+      }
+    },
+    {
+      "path": "files/part-04.mp4",
+      "label": {
+        "zh": "第 4 段 / 共 5 段",
+        "en": "Part 4 of 5"
+      }
+    },
+    {
+      "path": "files/part-05.mp4",
+      "label": {
+        "zh": "第 5 段 / 共 5 段",
+        "en": "Part 5 of 5"
+      }
+    }
+  ]
+}

@@ -1,0 +1,56 @@
+{
+  "type": "work",
+  "status": "published",
+  "order": 3,
+  "seed": 4193,
+  "size": "L",
+  "year": 2026,
+  "title": {
+    "zh": "小章鱼第二集 · 第二页",
+    "en": "Little Octopus, Episode 2 · Page Two"
+  },
+  "medium": {
+    "zh": "手绘风格动画短片",
+    "en": "Hand-drawn-style animated short"
+  },
+  "spec": {
+    "zh": "60 秒 · 第 1 段",
+    "en": "60 sec · Part 1"
+  },
+  "summary": {
+    "zh": "继《一点火花》之后，小章鱼的故事翻到第二页。 全片分为 2 段，可在页面下方下载。",
+    "en": "After A Little Spark, the little octopus turns to page two. Download all 2 parts below."
+  },
+  "cover": {
+    "src": "media/cover.webp",
+    "alt": {
+      "zh": "小章鱼第二集 · 第二页",
+      "en": "Little Octopus, Episode 2 · Page Two"
+    }
+  },
+  "hero": {
+    "kind": "video",
+    "src": "files/part-01.mp4",
+    "poster": "media/cover.webp",
+    "alt": {
+      "zh": "小章鱼第二集 · 第二页",
+      "en": "Little Octopus, Episode 2 · Page Two"
+    }
+  },
+  "files": [
+    {
+      "path": "files/part-01.mp4",
+      "label": {
+        "zh": "第 1 段 / 共 2 段",
+        "en": "Part 1 of 2"
+      }
+    },
+    {
+      "path": "files/part-02.mp4",
+      "label": {
+        "zh": "第 2 段 / 共 2 段",
+        "en": "Part 2 of 2"
+      }
+    }
+  ]
+}

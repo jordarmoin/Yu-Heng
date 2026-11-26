@@ -53,12 +53,44 @@
       "destination": "/zh/works/little-ke-3/index.html"
     },
     {
+      "source": "/zh/works/octo-page-two",
+      "destination": "/zh/works/octo-page-two/index.html"
+    },
+    {
+      "source": "/zh/works/octo-page-two/",
+      "destination": "/zh/works/octo-page-two/index.html"
+    },
+    {
+      "source": "/zh/works/world-execute-me",
+      "destination": "/zh/works/world-execute-me/index.html"
+    },
+    {
+      "source": "/zh/works/world-execute-me/",
+      "destination": "/zh/works/world-execute-me/index.html"
+    },
+    {
       "source": "/zh/works/xiaoke",
       "destination": "/zh/works/xiaoke/index.html"
     },
     {
       "source": "/zh/works/xiaoke/",
       "destination": "/zh/works/xiaoke/index.html"
+    },
+    {
+      "source": "/zh/works/xiazhong",
+      "destination": "/zh/works/xiazhong/index.html"
+    },
+    {
+      "source": "/zh/works/xiazhong/",
+      "destination": "/zh/works/xiazhong/index.html"
+    },
+    {
+      "source": "/zh/works/xingye",
+      "destination": "/zh/works/xingye/index.html"
+    },
+    {
+      "source": "/zh/works/xingye/",
+      "destination": "/zh/works/xingye/index.html"
     },
     {
       "source": "/en",
@@ -109,12 +141,44 @@
       "destination": "/en/works/little-ke-3/index.html"
     },
     {
+      "source": "/en/works/octo-page-two",
+      "destination": "/en/works/octo-page-two/index.html"
+    },
+    {
+      "source": "/en/works/octo-page-two/",
+      "destination": "/en/works/octo-page-two/index.html"
+    },
+    {
+      "source": "/en/works/world-execute-me",
+      "destination": "/en/works/world-execute-me/index.html"
+    },
+    {
+      "source": "/en/works/world-execute-me/",
+      "destination": "/en/works/world-execute-me/index.html"
+    },
+    {
       "source": "/en/works/xiaoke",
       "destination": "/en/works/xiaoke/index.html"
     },
     {
       "source": "/en/works/xiaoke/",
       "destination": "/en/works/xiaoke/index.html"
+    },
+    {
+      "source": "/en/works/xiazhong",
+      "destination": "/en/works/xiazhong/index.html"
+    },
+    {
+      "source": "/en/works/xiazhong/",
+      "destination": "/en/works/xiazhong/index.html"
+    },
+    {
+      "source": "/en/works/xingye",
+      "destination": "/en/works/xingye/index.html"
+    },
+    {
+      "source": "/en/works/xingye/",
+      "destination": "/en/works/xingye/index.html"
     },
     {
       "source": "/xiaoke",

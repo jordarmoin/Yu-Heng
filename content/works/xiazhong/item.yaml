@@ -1,0 +1,77 @@
+{
+  "type": "work",
+  "status": "published",
+  "order": 4,
+  "seed": 4194,
+  "size": "L",
+  "year": 2026,
+  "title": {
+    "zh": "匣中星河",
+    "en": "A Galaxy in a Box"
+  },
+  "medium": {
+    "zh": "3D 建模与互动展陈",
+    "en": "3D modelling and interactive exhibit"
+  },
+  "spec": {
+    "zh": "2 分 57 秒 · 第 1 段",
+    "en": "2 min 57 sec · Part 1"
+  },
+  "summary": {
+    "zh": "打开匣子，走进一座微缩展馆。收录 R09 横版演示和制作过程。 全片分为 4 段，可在页面下方下载。",
+    "en": "Open the box and step into a miniature museum. Includes the R09 widescreen demo and making-of film. Download all 4 parts below."
+  },
+  "cover": {
+    "src": "media/cover.webp",
+    "alt": {
+      "zh": "匣中星河",
+      "en": "A Galaxy in a Box"
+    }
+  },
+  "hero": {
+    "kind": "video",
+    "src": "files/part-01.mp4",
+    "poster": "media/cover.webp",
+    "alt": {
+      "zh": "匣中星河",
+      "en": "A Galaxy in a Box"
+    }
+  },
+  "files": [
+    {
+      "path": "files/part-01.mp4",
+      "label": {
+        "zh": "第 1 段 / 共 4 段",
+        "en": "Part 1 of 4"
+      }
+    },
+    {
+      "path": "files/part-02.mp4",
+      "label": {
+        "zh": "第 2 段 / 共 4 段",
+        "en": "Part 2 of 4"
+      }
+    },
+    {
+      "path": "files/part-03.mp4",
+      "label": {
+        "zh": "第 3 段 / 共 4 段",
+        "en": "Part 3 of 4"
+      }
+    },
+    {
+      "path": "files/part-04.mp4",
+      "label": {
+        "zh": "第 4 段 / 共 4 段",
+        "en": "Part 4 of 4"
+      }
+    },
+    {
+      "path": "files/making-of-xiazhong.mp4",
+      "label": {
+        "zh": "制作过程",
+        "en": "Making of"
+      }
+    }
+  ]
+}
