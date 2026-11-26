@@ -4,13 +4,14 @@ import sharp from 'sharp';
 import { createHash } from 'node:crypto';
 import { checkFiles } from './check-files.mjs';
 import { syncRoutes } from './routes.mjs';
+import { stageStatic } from './stage-static.mjs';
 const root = process.cwd();
 checkFiles('content');
 fs.mkdirSync('.cache', {recursive:true});
 fs.mkdirSync('site/public/content', {recursive:true});
 // Remove only generated copies so deleted drafts cannot leak into a later build.
 fs.rmSync('site/public/content', {recursive:true, force:true});
-fs.cpSync('content', 'site/public/content', {recursive:true});
+stageStatic('content', 'site/public/content');
 if (process.env.GALLERY_FIXTURE === '1') fs.cpSync('fixtures/works', 'site/public/content/works', {recursive:true});
 const manifest = {};
 const metadataCache=fs.existsSync('.cache/media-metadata.json')?JSON.parse(fs.readFileSync('.cache/media-metadata.json','utf8')):{};

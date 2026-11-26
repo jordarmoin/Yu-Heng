@@ -7,6 +7,7 @@
 - Add bilingual work pages for world.execute(me);, Starfields of the Twenty-Four Solar Terms, Little Octopus Episode 2, and A Galaxy in a Box.
 - Split three films into numbered MP4 files. Include the complete solar-term demo, its third-round A3 poster, and the A Galaxy in a Box making-of film.
 - Regenerate EdgeOne directory routes for the eight localized work pages.
+- Reuse identical binary assets on the build volume to avoid EdgeOne packaging ENOSPC. The workbox build produced the same 1,410 output files byte for byte.
 
 ### 2026-11-22 · Publish Little Ke · Vol. 3
 
